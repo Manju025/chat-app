@@ -56,10 +56,10 @@ const ChatWindow = () => {
       </div>
 
       <div className="flex flex-col flex-1 bg-purple-900 dark:bg-zinc-900">
-        <h1 className="text-2xl font-bold p-2 md:text-3xl p-4 text-white">
+        <h1 className="text-2xl font-bold pt-2 md:text-3xl p-4 text-white">
           Chat Bot
         </h1>
-        <div className="p-3 md:p-5 flex items-center justify-between">
+        <div className="px-3 py-2 flex items-center justify-between">
           <button
             onClick={() => setSidebarOpen((prev) => !prev)}
             className="px-3 py-1 rounded bg-white dark:bg-zinc-100 dark:text-black text-purple-900 md:hidden"
@@ -121,7 +121,7 @@ const ChatWindow = () => {
           <button
             type="submit"
             disabled={sending || !sessionId}
-            className="px-4 py-2 rounded bg-purple-700 bg-gray-800 text-white"
+            className="px-4 py-2 rounded bg-purple-700 dark:bg-gray-800 text-white"
           >
             Send
           </button>
