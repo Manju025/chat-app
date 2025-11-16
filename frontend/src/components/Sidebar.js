@@ -43,7 +43,7 @@ const Sidebar = ({ isMobile = false, onClose }) => {
           >
             <button
               onClick={toggleSidebar}
-              className={`p-2 pl-3 pr-3 bg-white text-purple-900 dark:bg-zinc-600 dark:text-white rounded transition-all z-10`}
+              className={`p-2 pl-3 pr-3 bg-white text-purple-900 dark:bg-zinc-600 dark:text-white rounded z-10`}
               aria-label={isOpen ? "Close sidebar" : "Open sidebar"}
             >
               {isOpen ? "<<" : ">>"}
